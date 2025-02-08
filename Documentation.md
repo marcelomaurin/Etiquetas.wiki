@@ -5,11 +5,14 @@ http://maurinsoft.com.br/index.php/docs/etiquetas/
 
 ## Instalação do Software
 Ao rodar o instalador surgirá a tela inicial
+
 ![](http://maurinsoft.com.br/wp-content/uploads/2022/07/image-41.png)
 
 Tela de identificação dos componentes
 Click no botão Avançar, para seguir com a instalação.
+
 http://maurinsoft.com.br/wp-content/uploads/2022/07/image-42.png
+
 Agora ele questionará se quer criar um atalho, check para que a aplicação crie um link na área de trabalho.
 
 
