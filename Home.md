@@ -27,3 +27,18 @@ Usage, maintenance, and support are not included.
 However, if needed, support can be requested, but charges may apply depending on the nature and complexity of the issue.
 
 There is a discussion group for this project where questions can be asked.
+
+# Español
+## Etiqueta
+Etiqueta es un software de código abierto y de uso gratuito diseñado para ayudar a pequeños emprendedores.
+
+Con él, es posible realizar diversas operaciones de etiquetado y rotulación, siendo útil para pequeñas fábricas, laboratorios y mercados.
+
+El software es completamente gratuito para su uso; sin embargo, en caso de requerir personalización, esta tendrá un costo.
+
+### Términos de Garantía
+Al ser gratuito, no se ofrecen garantías de ningún tipo.
+El uso, mantenimiento y soporte no están incluidos.
+No obstante, si es necesario, se podrá solicitar soporte, aunque podría tener un costo dependiendo del tipo de problema y su complejidad.
+
+Existe un grupo de discusión para este proyecto donde se pueden plantear dudas.
