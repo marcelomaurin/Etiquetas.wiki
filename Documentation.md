@@ -29,6 +29,7 @@ Click em Instalar, para continuar com o processo de instalação.
 ![](http://maurinsoft.com.br/wp-content/uploads/2022/07/image-44.png)
 
 Aguarde a instalação ser finalizada e click em concluir.
+
 ![](http://maurinsoft.com.br/wp-content/uploads/2022/07/image-45.png)
 
 O procedimento de instalação
