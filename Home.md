@@ -12,3 +12,18 @@ O Uso, manutenção e suporte não é contemplado.
 Porem caso necessário, o mesmo poderá ser solicitado, porem poderá ser cobrado dependendo do tipo de problema é da complexibilidade.
 
 Existe um grupo de discussão neste projeto que poderá ser lançado dúvida.
+
+# English
+## Etiqueta
+Etiqueta is an open-source software freely available to assist small entrepreneurs.
+
+With it, users can perform various labeling and tagging operations, making it useful for small factories, laboratories, and markets.
+
+The software is entirely free to use; however, customization services will incur a fee if required.
+
+### Warranty Terms
+Since it is free, there are no warranties of any kind.
+Usage, maintenance, and support are not included.
+However, if needed, support can be requested, but charges may apply depending on the nature and complexity of the issue.
+
+There is a discussion group for this project where questions can be asked.
